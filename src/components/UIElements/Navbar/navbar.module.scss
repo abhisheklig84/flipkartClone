@@ -1,0 +1,219 @@
+.navbarContainer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  background-color: #fff;
+
+  header {
+    max-width: 1600px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    padding: 12px 28px;
+    position: sticky;
+    top: 0px;
+    width: 100%;
+    z-index: 99999;
+
+    .leftSection {
+      align-items: center;
+      display: flex;
+      flex-grow: 1;
+
+      .logo {
+        margin-right: 36px;
+      }
+      .inputContainer {
+        display: flex;
+        align-items: center;
+        position: relative;
+
+        width: 100%;
+        background-color: #f0f5ff;
+        border-radius: 8px;
+        position: relative;
+        border-radius: 8px;
+
+        .iconContainer {
+          background-color: transparent;
+          cursor: pointer;
+          padding: 8px 8px 8px 12px;
+        }
+
+        .searchContainer {
+          width: calc(100% - 20px);
+          input {
+            width: 99.5%;
+            background-color: transparent;
+            border: 0;
+            font-size: 18px;
+            height: 40px;
+            outline: 0 none;
+            width: 100%;
+          }
+        }
+
+        .dropDownContainer {
+          position: absolute;
+          top: 43px;
+          height: 347px;
+          background-color: #fff;
+          border-radius: 0 0 8px 8px;
+          box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+          width: 100%;
+
+          .title {
+            color: #666;
+            font-size: 15px;
+            font-weight: 500;
+            line-height: 20px;
+            padding: 16px 0 4px 8px;
+            margin: 0px;
+            font-family: inter_regular, fallback-inter_regular, Arial,
+              sans-serif;
+          }
+
+          .individualList {
+            display: flex;
+            align-items: center;
+            padding: 4px 8px;
+            cursor: pointer;
+            img {
+              width: 32px;
+              height: 32px;
+            }
+            p {
+              margin: 0px;
+              font-size: 16px;
+              line-height: 20px;
+              margin-left: 4px;
+              color: #000;
+            }
+          }
+        }
+      }
+    }
+  }
+  .rightSection {
+    display: flex;
+    align-items: center;
+    width: 531px;
+
+    .loginDropDownContainer {
+      width: 278px;
+      // height: 200px;
+      background-color: #ffffff;
+      border: 1px solid #6f6565;
+      border: 1px solid #f0f0f0;
+      z-index: 9999999;
+      border-radius: 8px;
+      box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.2);
+
+      .topSection {
+        display: flex;
+        align-items: center;
+        border-bottom: 1px solid #e0e0e0;
+        border-bottom: 1px solid #e0e0e0;
+        font-size: 16px;
+        justify-content: space-between;
+        line-height: 24px;
+        padding: 12px;
+        p {
+          font-size: 17px;
+          line-height: 24px;
+          &:first-of-type {
+            color: #000;
+          }
+          &:last-of-type {
+            color: #2a55e5;
+          }
+        }
+      }
+
+      .bottomSection {
+        .list {
+          align-items: center;
+          display: flex;
+          padding: 8px 12px;
+          white-space: nowrap;
+          color: #000;
+          cursor: pointer;
+          font-size: 15px;
+          line-height: 20px;
+          text-align: center;
+          &:hover {
+            background-color: #fafafa;
+          }
+        }
+      }
+    }
+
+    .loginButton {
+      display: flex;
+      align-items: center;
+      position: relative;
+      margin: 0 20px;
+      padding: 8px;
+      font-size: 16px;
+      line-height: 24px;
+      cursor: pointer;
+      white-space: nowrap;
+      border: 1px solid transparent;
+      svg {
+        transition: transform 0.25s ease;
+        &:first-of-type {
+          margin-right: 8px;
+        }
+        &:last-of-type {
+          margin-left: 8px;
+        }
+      }
+
+      &:hover {
+        background-color: #2a55e5;
+        border-radius: 8px;
+        align-items: center;
+
+        box-sizing: border-box;
+        display: flex;
+        color: #fff;
+
+        svg {
+          &:last-of-type {
+            transform: rotate(180deg);
+          }
+        }
+      }
+    }
+
+    .cartButton {
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      cursor: pointer;
+      svg {
+        margin-right: 8px;
+      }
+    }
+
+    .sellerButton {
+      display: flex;
+      align-items: center;
+      padding: 0 20px;
+      white-space: nowrap;
+      cursor: pointer;
+      svg {
+        margin-right: 8px;
+      }
+    }
+    .dotIcon {
+      display: flex;
+      align-items: center;
+      padding: 0 20px 0 30px;
+      width: 42px;
+      height: 42px;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+  }
+}

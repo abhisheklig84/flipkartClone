@@ -1,0 +1,45 @@
+export const productCategoryList = [
+  {
+    link: "https://rukminim1.flixcart.com/fk-p-flap/128/128/image/e00302d428f5c7be.png?q=100",
+    text: "Minutes",
+  },
+  {
+    link: "	https://rukminim1.flixcart.com/fk-p-flap/128/128/image/5f2ee7f883cdb774.png?q=100",
+    text: "Mobiles & Tablets",
+  },
+  {
+    link: "	https://rukminim1.flixcart.com/fk-p-flap/128/128/image/ff559cb9d803d424.png?q=100",
+    text: "Fashion",
+    showDropDown: true,
+  },
+  {
+    link: "	https://rukminim1.flixcart.com/fk-p-flap/128/128/image/af646c36d74c4be9.png?q=100",
+    text: "Electronics",
+    showDropDown: true,
+  },
+
+  {
+    link: "https://rukminim1.flixcart.com/fk-p-flap/128/128/image/e90944802d996756.jpg?q=100",
+    text: "TVs & Appliances",
+  },
+
+  {
+    link: "	https://rukminim1.flixcart.com/fk-p-flap/128/128/image/1788f177649e6991.png?q=100",
+    text: "Home & Furniture",
+    showDropDown: true,
+  },
+
+  {
+    link: "	https://rukminim1.flixcart.com/fk-p-flap/128/128/image/3c647c2e0d937dc5.png?q=100",
+    text: "Flight Bookings",
+  },
+  {
+    link: "	https://rukminim1.flixcart.com/fk-p-flap/128/128/image/b3020c99672953b9.png?q=100",
+    text: "Beauty, Food..",
+    showDropDown: true,
+  },
+  {
+    link: "	https://rukminim1.flixcart.com/fk-p-flap/128/128/image/e730a834ad950bae.png?q=100",
+    text: "Grocery.",
+  },
+];

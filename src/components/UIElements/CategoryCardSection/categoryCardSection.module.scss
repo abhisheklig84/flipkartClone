@@ -1,0 +1,74 @@
+.categorySection {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 522px;
+  height: 710px;
+  background-color: #fff;
+  cursor: pointer;
+
+  .sectionHeader {
+    width: calc(100% - 32px);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    .sectionTitle {
+      color: #1f1f1f;
+      border-width: 0;
+      box-sizing: border-box;
+      display: inline;
+      white-space: nowrap;
+      overflow-wrap: break-word;
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      word-wrap: normal;
+      vertical-align: middle;
+    }
+
+    .svgContainer {
+      border-radius: 42px;
+      background-color: #2a55e5;
+      cursor: pointer;
+      svg {
+        margin: 3px 5px;
+      }
+    }
+  }
+
+  .cardList {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0 16px;
+
+    .categoryCard {
+      padding: 12px;
+      background: linear-gradient(#ffffff, #ffffff);
+      border: 1px solid #ebebeb;
+      width: 215px;
+      .cardImage {
+        width: 199px;
+        height: 199px;
+        object-fit: contain;
+      }
+      .cardContent {
+        padding-top: 16px;
+        p {
+          font-size: 17px;
+          letter-spacing: -0.01px;
+          line-height: 24px;
+          &.cardTitle {
+            color: #000;
+          }
+          &.cardOffer {
+            color: #108934;
+            font-weight: 600;
+          }
+        }
+      }
+    }
+  }
+}

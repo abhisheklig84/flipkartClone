@@ -1,0 +1,16 @@
+.layoutContainer {
+  width: 100%;
+  position: relative;
+
+  .navbarWrapper {
+    width: inherit;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 10000;
+  }
+
+  .childwrapper {
+    padding-top: 68px;
+  }
+}
